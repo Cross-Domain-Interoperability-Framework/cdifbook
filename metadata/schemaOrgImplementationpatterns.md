@@ -122,7 +122,7 @@ Each CDIF building block defines a conformance URI that must be listed in the ca
 | cdifCore | `https://w3id.org/cdif/core/1.1/` |
 | cdifOptional (Discovery) | `https://w3id.org/cdif/discovery/1.1/` |
 
-Extended profiles add additional conformance URIs (e.g. `https://w3id.org/cdif/datadescription/1.1/`, `https://w3id.org/cdif/provenance/1.1/`).
+Extended profiles add additional conformance URIs (e.g. `https://w3id.org/cdif/datadescription/1.1/`, `https://w3id.org/cdif/provenance/1.0/`).
 
 JSON keys prefixed with '@' are keywords defined in the [JSON-LD specification]( https://www.w3.org/TR/json-ld11/#keywords) (see table below)
 
