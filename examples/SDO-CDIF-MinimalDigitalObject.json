@@ -7,7 +7,8 @@
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
         "dcat": "http://www.w3.org/ns/dcat#",
         "ark": "https://n2t.net/",
-        "ex": "https://example.org/"
+        "ex": "https://example.org/",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ark:/99152/URIforTheDigitalObject",
     "@type": [
@@ -33,15 +34,17 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:dateModified": "2017-05-23",
         "schema:about": {
-            "@id": "ex:URIforDescribedResource"
+            "@id": "ark:/99152/URIforTheDigitalObject"
         },
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
             }
         ]
     },

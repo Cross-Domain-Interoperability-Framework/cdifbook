@@ -9,7 +9,8 @@
         "dcat": "http://www.w3.org/ns/dcat#",
         "dqv": "http://www.w3.org/ns/dqv#",
         "imf": "https://www.imf.org/external/np/",
-        "nerc": "https://vocab.nerc.ac.uk/"
+        "nerc": "https://vocab.nerc.ac.uk/",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ex:URIforNode22461234",
     "@type": [
@@ -24,7 +25,9 @@
     ],
     "schema:publishingPrinciples": [
         {
-            "@type": "schema:CreativeWork",
+            "@type": [
+                "schema:CreativeWork"
+            ],
             "schema:name": "publishing principles for dummies",
             "schema:url": "https://cdif.org/resources/policy/264"
         }
@@ -40,6 +43,7 @@
     ],
     "schema:variableMeasured": [
         {
+            "@id": "ex:variable/arrayID",
             "@type": [
                 "schema:PropertyValue",
                 "cdi:InstanceVariable"
@@ -51,6 +55,7 @@
             ]
         },
         {
+            "@id": "ex:variable/averageAge",
             "@type": [
                 "schema:StatisticalVariable",
                 "schema:PropertyValue",
@@ -73,12 +78,16 @@
     ],
     "dqv:hasQualityMeasurement": [
         {
-            "@type": "dqv:QualityMeasurement",
+            "@type": [
+                "dqv:QualityMeasurement"
+            ],
             "dqv:isMeasurementOf": "nerc:collection/L27/current/ARGO_QC",
             "dqv:value": "good"
         },
         {
-            "@type": "dqv:QualityMeasurement",
+            "@type": [
+                "dqv:QualityMeasurement"
+            ],
             "dqv:isMeasurementOf": "imf:dsbb/2003/eng/dqaf.htm",
             "dqv:value": "http://linkToASpecificQualityReport"
         }
@@ -89,12 +98,20 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:identifier": "ex:URIforNode22461234",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
+            },
+            {
+                "@id": "https://w3id.org/cdif/discovery/2.0"
+            },
+            {
+                "@id": "https://w3id.org/cdif/data_description/2.0"
             }
         ],
         "schema:dateModified": "2014-02-23",

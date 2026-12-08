@@ -6,7 +6,8 @@
         "spdx": "http://spdx.org/rdf/terms#",
         "ex": "https://example.org/",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
-        "dcat": "http://www.w3.org/ns/dcat#"
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ex:URIforNode224612345",
     "@type": [
@@ -18,7 +19,9 @@
     "schema:url": "ex:locatortoGETlandingPage",
     "schema:publishingPrinciples": [
         {
-            "@type": "schema:CreativeWork",
+            "@type": [
+                "schema:CreativeWork"
+            ],
             "schema:url": "https://cdif.org/resources/policy/264"
         }
     ],
@@ -32,9 +35,14 @@
             "schema:documentation": "URL for a service description document",
             "schema:potentialAction": [
                 {
-                    "@type": "schema:SearchAction",
+                    "@type": [
+                        "schema:SearchAction"
+                    ],
+                    "schema:name": "Download dataset 1234",
                     "schema:target": {
-                        "@type": "schema:EntryPoint",
+                        "@type": [
+                            "schema:EntryPoint"
+                        ],
                         "schema:contentType": [
                             "application/x-netcdf",
                             "text/tab-separated-values"
@@ -47,7 +55,9 @@
                     },
                     "schema:query-input": [
                         {
-                            "@type": "schema:PropertyValueSpecification",
+                            "@type": [
+                                "schema:PropertyValueSpecification"
+                            ],
                             "schema:valueName": "format",
                             "schema:description": "The desired format requested either 'application/x-netcdf' or 'text/tab-separated-values'",
                             "schema:valueRequired": true,
@@ -56,7 +66,9 @@
                     ]
                 }
             ],
-            "schema:termsOfService": "string or CreativeWork"
+            "schema:termsOfService": [
+                "string or CreativeWork"
+            ]
         }
     ],
     "schema:license": [
@@ -68,12 +80,14 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:identifier": "ex:URIforNode224612345",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
             }
         ],
         "schema:dateModified": "2014-02-23",

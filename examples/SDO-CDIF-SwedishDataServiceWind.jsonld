@@ -7,7 +7,8 @@
         "ex": "https://example.org/",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
         "dcat": "http://www.w3.org/ns/dcat#",
-        "metadata": "https://doi.org/"
+        "metadata": "https://doi.org/",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@type": [
         "schema:Dataset"
@@ -23,7 +24,9 @@
         "2020/2022"
     ],
     "schema:publisher": {
-        "@type": "schema:Organization",
+        "@type": [
+            "schema:Organization"
+        ],
         "@id": "https://snd.gu.se",
         "schema:name": "Swedish National Data Service"
     },
@@ -37,7 +40,7 @@
             ],
             "schema:name": "ID 006 - Vero, Beskattning av vind- och solkraftverk Norge.pdf",
             "schema:contentUrl": "https://snd.gu.se/en/catalogue/download/dataset/2023-69-1/4?filename=ID+006+-+Vero%2C+Beskattning+av+vind-+och+solkraftverk+Norge.pdf",
-            "schema:contentSize": 356791,
+            "schema:contentSize": "356791",
             "schema:encodingFormat": [
                 "application/pdf"
             ],
@@ -49,7 +52,7 @@
             ],
             "schema:name": "ID 042 - Nye regler om stigning i grundskylden p...pdf",
             "schema:contentUrl": "https://snd.gu.se/en/catalogue/download/dataset/2023-69-1/4?filename=ID+042+-+Nye+regler+om+stigning+i+grundskylden+p...pdf",
-            "schema:contentSize": 739978,
+            "schema:contentSize": "739978",
             "schema:encodingFormat": [
                 "application/pdf"
             ],
@@ -62,12 +65,17 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:identifier": "https://metadata.org/10.5878/tnzz-m331",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
+            },
+            {
+                "@id": "https://w3id.org/cdif/discovery/2.0"
             }
         ],
         "schema:about": {

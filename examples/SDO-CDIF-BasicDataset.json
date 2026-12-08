@@ -6,7 +6,8 @@
         "spdx": "http://spdx.org/rdf/terms#",
         "ex": "https://example.org/",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
-        "dcat": "http://www.w3.org/ns/dcat#"
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ex:URIforNode2246",
     "@type": [
@@ -18,7 +19,9 @@
     "schema:url": "https://example.org/locatortoGETlandingPage",
     "schema:publishingPrinciples": [
         {
-            "@type": "schema:CreativeWork",
+            "@type": [
+                "schema:CreativeWork"
+            ],
             "schema:name": "the big example.org policy document",
             "schema:url": "https://cdif.org/resources/policy/264"
         }
@@ -41,12 +44,14 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:identifier": "ex:URIforNode2246",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
             }
         ],
         "schema:dateModified": "2014-02-23",

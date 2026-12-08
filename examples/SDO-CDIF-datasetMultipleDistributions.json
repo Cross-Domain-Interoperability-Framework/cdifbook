@@ -7,7 +7,8 @@
         "ex": "https://example.org/",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
         "dcat": "http://www.w3.org/ns/dcat#",
-        "ark": "https://n2t.net/"
+        "ark": "https://n2t.net/",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ex:URIforTheDataset",
     "@type": [
@@ -16,16 +17,22 @@
     "schema:name": "Tabular dataset metadata",
     "schema:description": "example documentation that will validate with CDIF schema.org JSON schema. includes both multiple distributions.",
     "schema:identifier": {
-        "@type": "schema:PropertyValue",
+        "@type": [
+            "schema:PropertyValue"
+        ],
         "schema:description": "this is redundant with @id, but makes identification of the described dataset explicit",
-        "schema:propertyID": "https://registry.identifiers.org/registry/ark",
+        "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/ark"
+        },
         "schema:scheme": "https://registry.identifiers.org/registry/ark",
         "schema:value": "ark:/99152/63v4yo3eeqepj0",
         "schema:url": "https://n2t.net/ark:/99152/63v4yo3eeqepj0"
     },
     "schema:publishingPrinciples": [
         {
-            "@type": "schema:CreativeWork",
+            "@type": [
+                "schema:CreativeWork"
+            ],
             "schema:url": "https://example.org/id/policy",
             "schema:name": "Digital Object Policy",
             "schema:description": "policies used in management of the described resource..."
@@ -39,7 +46,9 @@
             "schema:contentUrl": "https://example.org/datasets/1234567890.csv",
             "schema:description": "A comma delimited text distribution of the data following csv on the web W3C conventions (a digitalObject...). We do not consider the URL that locates this particular digitalObject as the identifier for the object, so this DataDownload is a blank node. ",
             "spdx:checksum": {
-                "@type": "spdx:Checksum",
+                "@type": [
+                    "spdx:Checksum"
+                ],
                 "spdx:algorithm": "spdx:checksumAlgorithm_md5",
                 "spdx:checksumValue": "0BAA1B8"
             },
@@ -63,7 +72,9 @@
             "schema:contentUrl": "https://example.org/datasets/1234567890.rdb",
             "schema:description": "A comma delimited text distribution of the data using USGS RDB conventions (a digitalObject...). We do not consider the URL that locates this particular digitalObject as the identifier for the object, so this DataDownload is a blank node. ",
             "spdx:checksum": {
-                "@type": "spdx:Checksum",
+                "@type": [
+                    "spdx:Checksum"
+                ],
                 "spdx:algorithm": "spdx:checksumAlgorithm_md5",
                 "spdx:checksumValue": "0F119B7"
             },
@@ -91,11 +102,15 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:description": "information about this metadata record",
         "schema:maintainer": {
-            "@type": "schema:Person",
+            "@type": [
+                "schema:Person"
+            ],
             "@id": "https://orcid.org/identifierForMetadataProducer",
             "schema:name": "metadata creator-editor-steward name",
             "schema:description": "person responsible for the metadata"
@@ -106,7 +121,7 @@
         "schema:dateModified": "2014-02-23",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
             }
         ]
     }

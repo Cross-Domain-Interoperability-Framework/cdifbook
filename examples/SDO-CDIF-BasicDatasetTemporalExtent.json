@@ -25,7 +25,9 @@
     ],
     "schema:publishingPrinciples": [
         {
-            "@type": "schema:CreativeWork",
+            "@type": [
+                "schema:CreativeWork"
+            ],
             "schema:name": "big book of publishing policies",
             "schema:url": "https://cdif.org/resources/policy/264"
         }
@@ -41,40 +43,60 @@
     ],
     "schema:temporalCoverage": [
         {
-            "@type": "time:ProperInterval",
+            "@type": [
+                "time:ProperInterval"
+            ],
             "time:hasBeginning": {
-                "@type": "time:Instant",
+                "@type": [
+                    "time:Instant"
+                ],
                 "time:inTimePosition": {
-                    "@type": "time:TimePosition",
-                    "time:nominalPosition": 345,
+                    "@type": [
+                        "time:TimePosition"
+                    ],
+                    "time:numericPosition": 345,
                     "time:hasTRS": "http://www.opengis.net/def/crs/OGC/0/ChronometricGeologicTime"
                 }
             },
             "time:hasEnd": {
-                "@type": "time:Instant",
+                "@type": [
+                    "time:Instant"
+                ],
                 "time:inTimePosition": {
-                    "@type": "time:TimePosition",
-                    "time:nominalPosition": 298,
+                    "@type": [
+                        "time:TimePosition"
+                    ],
+                    "time:numericPosition": 298,
                     "time:hasTRS": "http://www.opengis.net/def/crs/OGC/0/ChronometricGeologicTime"
                 }
             }
         },
         {
-            "@type": "time:ProperInterval",
+            "@type": [
+                "time:ProperInterval"
+            ],
             "schema:description": "Approximate geologic age of 26.2 Ma",
             "time:hasBeginning": {
-                "@type": "time:Instant",
+                "@type": [
+                    "time:Instant"
+                ],
                 "time:inTimePosition": {
-                    "@type": "time:TimePosition",
-                    "time:nominalPosition": 26.2,
+                    "@type": [
+                        "time:TimePosition"
+                    ],
+                    "time:numericPosition": 26.2,
                     "time:hasTRS": "http://www.opengis.net/def/crs/OGC/0/ChronometricGeologicTime"
                 }
             },
             "time:hasEnd": {
-                "@type": "time:Instant",
+                "@type": [
+                    "time:Instant"
+                ],
                 "time:inTimePosition": {
-                    "@type": "time:TimePosition",
-                    "time:nominalPosition": 26.2,
+                    "@type": [
+                        "time:TimePosition"
+                    ],
+                    "time:numericPosition": 26.2,
                     "time:hasTRS": "http://www.opengis.net/def/crs/OGC/0/ChronometricGeologicTime"
                 }
             }
@@ -102,12 +124,17 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:identifier": "ex:URIforNode2246123",
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
+            },
+            {
+                "@id": "https://w3id.org/cdif/discovery/2.0"
             }
         ],
         "schema:dateModified": "2014-02-23",

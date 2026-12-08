@@ -6,7 +6,8 @@
         "spdx": "http://spdx.org/rdf/terms#",
         "ex": "https://example.org/",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
-        "dcat": "http://www.w3.org/ns/dcat#"
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "prov": "http://www.w3.org/ns/prov#"
     },
     "@id": "ex:URIforDescribedResource",
     "@type": [
@@ -24,12 +25,16 @@
     "schema:creator": {
         "@list": [
             {
-                "@type": "schema:Person",
+                "@type": [
+                    "schema:Person"
+                ],
                 "schema:name": "first author",
                 "schema:identifier": "https://orcid.org/0000-0035-2922-7653"
             },
             {
-                "@type": "schema:Person",
+                "@type": [
+                    "schema:Person"
+                ],
                 "schema:name": "second author",
                 "schema:identifier": "https://orcid.org/0000-0045-8022-7412"
             }
@@ -37,19 +42,27 @@
     },
     "schema:contributor": [
         {
-            "@type": "schema:Role",
+            "@type": [
+                "schema:Role"
+            ],
             "schema:roleName": "Laboratory Technician",
             "schema:contributor": {
-                "@type": "schema:Person",
+                "@type": [
+                    "schema:Person"
+                ],
                 "schema:name": "Patricia Goodtech",
                 "schema:identifier": "https://orcid.org/0000-0015-6022-7302"
             }
         },
         {
-            "@type": "schema:Role",
+            "@type": [
+                "schema:Role"
+            ],
             "schema:roleName": "Image processor",
             "schema:contributor": {
-                "@type": "schema:Person",
+                "@type": [
+                    "schema:Person"
+                ],
                 "schema:name": "Alejandra Miserando",
                 "schema:identifier": "https://orcid.org/0000-0005-8521-7511"
             }
@@ -73,21 +86,25 @@
             "schema:Dataset"
         ],
         "schema:additionalType": [
-            "dcat:CatalogRecord"
+            {
+                "@id": "dcat:CatalogRecord"
+            }
         ],
         "schema:dateModified": "2017-05-23",
         "schema:about": {
             "@id": "ex:URIforDescribedResource"
         },
         "schema:maintainer": {
-            "@type": "schema:Organization",
+            "@type": [
+                "schema:Organization"
+            ],
             "schema:name": "J. Tally microimagery lab",
             "schema:email": "metadata@microimagerylab.org",
             "schema:identifier": "https://ror.org/884jk511"
         },
         "dcterms:conformsTo": [
             {
-                "@id": "ex:cdif_SDO_profile_uri"
+                "@id": "https://w3id.org/cdif/core/2.0"
             }
         ]
     },
